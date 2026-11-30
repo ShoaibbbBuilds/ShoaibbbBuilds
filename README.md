@@ -88,9 +88,6 @@ I enjoy turning ideas into practical software — from web applications and work
 <img src="https://raw.githubusercontent.com/ShoaibbbBuilds/ShoaibbbBuilds/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 
 </div>
-
----
-
 <div align="center">
 
 *Always learning. Always building.*
