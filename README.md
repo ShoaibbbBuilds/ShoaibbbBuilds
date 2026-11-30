@@ -74,7 +74,9 @@ I enjoy turning ideas into practical software — from web applications and work
 <div align="center">
 
 <!-- Replace YOUR_LEETCODE_USERNAME with your exact LeetCode username. -->
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics" />
+<a href="https://leetcode.com/u/Shoaib81/">
+  <img src="https://leetcard.jacoblin.cool/Shoaib81?theme=dark&font=Fira%20Code&ext=heatmap" alt="Shoaib's LeetCode statistics" />
+</a>
 
 </div>
 
