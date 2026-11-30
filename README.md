@@ -40,6 +40,19 @@ I enjoy turning ideas into practical software — from web applications and work
 
 </div>
 
+
+## GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShoaibbbBuilds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=ShoaibbbBuilds&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShoaibbbBuilds&layout=compact&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Most used languages" />
+</div>
+
+
 ## Tech Stack
 
 ### Languages
@@ -68,16 +81,7 @@ I enjoy turning ideas into practical software — from web applications and work
 
 > Some technologies are used in projects; others are currently being learned. This list is a snapshot, not a claim of expert-level proficiency.
 
-## GitHub Overview
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShoaibbbBuilds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9&icon_color=79C0FF&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ShoaibbbBuilds&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
-</div>
-
-<div align="center">
-  <img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShoaibbbBuilds&layout=compact&hide_border=true&bg_color=0D1117&title_color=79C0FF&text_color=C9D1D9" alt="Most used languages" />
-</div>
 
 <div align="center">
 
